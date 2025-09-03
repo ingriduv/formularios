@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>actividad 1 </title>
+</head>
+
+<body>
+    <h1>calificacion del restaurante</h1>
+    <form action="encuesta" method="post">
+        <fieldset>
+            <legend>encuesta</legend>
+            <div>
+                <h3>recomendarias este restaurante con tus amigos?</h3>
+                <label for="respuesta">si</label>
+                <input type="radio" name="respuesta" id="respuesta" value="respuestas"> 
+
+                <label for="respuesta">no</label>
+                <input type="radio" name="respuesta" id="respuesta" value="respuestas"> 
+            </div>
+            <div>
+                <label for="estrellas">califica el restaurante</label>
+                <select name="gustos" id="gustos">
+                    <option value="">seleccionar estrellas</option>
+                    <option value="estrellas">⭐</option>
+                    <option value="estrellas">⭐⭐</option>
+                    <option value="estrellas">⭐⭐⭐</option>
+                    <option value="estrellas">⭐⭐⭐⭐</option>
+                    <option value="estrellas">⭐⭐⭐⭐⭐</option>
+                </select>
+                <input type="submit" name="enviar">
+            </div>
+        </fieldset>
+    </form>
+</body>
+
+</html>

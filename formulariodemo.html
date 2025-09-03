@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>formulario demo </h1>
+    <h2>socilicitando gustos a un cliente </h2>
+
+    <!--para organizar el formulario utilizaremos etiquetas fieldset
+    legend y div. todo el formulario debe ir dentro de la etiqueta 
+    form
+    -->
+
+    <form action="" method="post"><!--crea es el principio del formulario-->
+        <fieldset><!--crea un cuadro -->
+            <legend>datos personales</legend>
+            <div><!---->
+                <label for="nombre">nombre</label>
+                <input type="text" name="nombre" id="nombre">
+
+                <label for="apellido">apellido</label>
+                <input type="text" name="apelldio" id="apellido">
+            </div>
+            <div>
+                <label for="email">email</label>
+                <input type="email" name="email" id="email">
+            </div>
+        </fieldset>
+        <fieldset>
+            <legend>gustos</legend>
+            <label for="gustos">seleccionar un gusto</label>
+            <select name="gustos" id="gustos">
+                <option value="">seleccionar un gusto</option>
+                <option value="musica">musica</option>
+                <option value="cine">cine</option>
+                <option value="deportes">deportes</option>
+            </select>
+        </fieldset>
+        <input type="submit" value="guardar">
+
+    </form>
+</body>
+</html>

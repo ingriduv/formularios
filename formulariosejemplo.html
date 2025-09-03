@@ -32,5 +32,55 @@
     <input type="date" name="nacimiento" id="nacimiento">
 
 
+
+    <label for="comida">comida asado</label>
+    <input type="radio" name="comida" id="comida" value="asado"> 
+    <!--value significa valor-->
+
+    <label for="comida1">comida pizza</label>
+    <input type="radio" name="comida" id="comida1" value="pizza">
+
+    <label for="comida2">comida canelones</label>
+    <input type="radio" name="comida" id="comida2" value="canelones">
+
+    <label for="deporte1">patin</label>
+    <input type="checkbox" name="deporte" id="deporte1" value="patin">
+
+    <label for="deporte_2">natacion</label>
+    <input type="checkbox" name="deporte2" id="deporte2" value="natacion">
+
+    <label for="color">paletas de colores</label>
+    <input type="color" name="color" id="color" value="#00ff00">
+
+    <!-- subir archivos -->
+
+    <label for="">subir un archivo</label>
+    <input type="file" name="archivo" id="archivo">
+
+    <h3>selector de una lista desplegable</h3>
+    <p>
+        me permite elegir un elemento de una lista de opciones
+    </p>
+    <label for="cursos">cursos del cet 30</label>
+    <select name="cursos" id="cursos">
+        <option value="">seleccione una opcion</option>
+        <option value="primero">primero</option>
+        <option value="segundo">segundo</option>
+        <option value="tercero">tercero</option>
+    </select>
+
+    <h3>texto de multiples lineas</h3>
+    <p>
+        sirve para escribir mucho texto organizado en filas y columnas.
+        se  utiliza los atributos rows y cols para definir filas y columnas 
+        respectivamente utilizando valores enteros
+    </p>
+    <label for="comentario">escribir un cometario</label>
+    <textarea name="comentario" id="comentario" cols="20" rows="20"></textarea>
+    <h3>envio del formulario</h3>
+
+    <input type="submit" name="enviar">
+
+
 </body>
 </html>
